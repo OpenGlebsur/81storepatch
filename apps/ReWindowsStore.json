@@ -1,0 +1,9 @@
+{
+  "displayname": "ReWindowsStore ESU",
+  "productType": "app",
+  "publisherName": "OpenGlebsur",
+  "fileType": ".appx",
+  "category": "utility",
+  "imgUrl": "https://i.postimg.cc/Wd9tHWRC/Logo-scale-100.png",
+  "downloadUri": "https://github.com/OpenGlebsur/openglebsur.github.io/raw/refs/heads/main/WinStore_1.0.0.13_AnyCPU.appx"
+}

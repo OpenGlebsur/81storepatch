@@ -1,0 +1,9 @@
+{
+  "displayname": "Get Started",
+  "productType": "app",
+  "publisherName": "Microsoft Corporation",
+  "fileType": ".appx",
+  "category": "education",
+  "imgUrl": "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/get-started.png",
+  "downloadUri": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Microsoft%20Apps/Get%20Started/Microsoft.Getstarted_1.4.11.1_x64__8wekyb3d8bbwe.appx"
+}

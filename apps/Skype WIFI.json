@@ -1,0 +1,9 @@
+{
+  "displayname": "Skype WiFi For Desktop",
+  "productType": "app",
+  "publisherName": "Microsoft",
+  "fileType": ".appx",
+  "category": "utility",
+  "imgUrl": "https://via.placeholder.com/110?text=Skype+WiFi",
+  "downloadUri": "https://github.com/OpenGlebsur/openglebsur.github.io/raw/refs/heads/main/Skype%20Wifi%20For%20Desktop.appx"
+}

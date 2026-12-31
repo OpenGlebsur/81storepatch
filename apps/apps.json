@@ -1,0 +1,47 @@
+[
+  {
+    "displayname": "eBay",
+    "productType": "app",
+    "publisherName": "eBay Inc.",
+    "fileType": ".appx",
+    "category": "shopping",
+    "imgUrl": "https://via.placeholder.com/110?text=eBay",
+    "downloadUri": "https://appxbox.dankassassin368.com/download/1xhOcALh9WfocJTFIo5HdEeepr4SRmsZS/eBayInc.eBay_1.1.1.53_neutral__1618n3s9xq8tw.appx"
+  },
+  {
+    "displayname": "iHeartRadio",
+    "productType": "app",
+    "publisherName": "Clear Channel Radio Digital",
+    "fileType": ".appx",
+    "category": "music",
+    "imgUrl": "https://via.placeholder.com/110?text=iHeartRadio",
+    "downloadUri": "https://appxbox.dankassassin368.com/download/1OfxADllMrI7GTvgzeSRZpoRsLqKSp2_y/ClearChannelRadioDigital.iHeartRadio_4.3.0.16_neutral__a76a11dkgb644.appx"
+  },
+  {
+    "displayname": "Wordament",
+    "productType": "app",
+    "publisherName": "Microsoft Studios",
+    "fileType": ".appx",
+    "category": "game",
+    "imgUrl": "https://via.placeholder.com/110?text=Wordament",
+    "downloadUri": "https://appxbox.dankassassin368.com/download/1--Z0rIvQXvGv1vk1hIBYAG_cJ3ax_Wey/Microsoft.Studios.Wordament_2.8.4.0_x86__8wekyb3d8bbwe.appx"
+  },
+  {
+    "displayname": "Skype",
+    "productType": "app",
+    "publisherName": "Microsoft Corporation",
+    "fileType": ".appx",
+    "category": "communication",
+    "imgUrl": "https://via.placeholder.com/110?text=Skype",
+    "downloadUri": "https://appxbox.dankassassin368.com/download/1zo3hosdtUopo_9FmQb1ye28ys0tRKOM4/Microsoft.SkypeApp_1.2.0.129_x86__kzf8qxf38zg5c.appx"
+  },
+  {
+    "displayname": "Shazam",
+    "productType": "app",
+    "publisherName": "Shazam Entertainment Limited",
+    "fileType": ".appx",
+    "category": "music",
+    "imgUrl": "https://via.placeholder.com/110?text=Shazam",
+    "downloadUri": "https://appxbox.dankassassin368.com/download/1mMp3zG6zi70OP1QzHqi0PEooumT_N2hO/ShazamEntertainmentLtd.Shazam_1.5.0.408_x86__pqbynwjfrbcg4.appx"
+  }
+]

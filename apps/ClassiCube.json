@@ -1,0 +1,9 @@
+{
+  "displayname": "ClassiCube",
+  "productType": "game",
+  "publisherName": "ClassiCube Team",
+  "fileType": ".appx",
+  "category": "games",
+  "imgUrl": "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/classicube.png",
+  "downloadUri": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/classicube/ClassiCube.appx"
+}

@@ -1,0 +1,9 @@
+{
+    "displayname" : "Chrome Metro",
+    "productType" : "app",
+    "publisherName" : "OpenGlebsur",
+    "fileType": ".appx",
+    "category" : "",
+    "imgUrl" : "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/ChromeMetro.png",
+    "downloadUri" : "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/APPXs/ChromeUWP_1.0.0.0_AnyCPU.appx"
+}

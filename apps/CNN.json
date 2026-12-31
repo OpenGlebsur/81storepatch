@@ -1,0 +1,9 @@
+{
+  "displayname": "CNN for Windows 8",
+  "productType": "app",
+  "publisherName": "CNN corp",
+  "fileType": ".appx",
+  "category": "News & Weather",
+  "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cnn_logo_red_background.png",
+  "downloadUri": "https://raw.githubusercontent.com/droidjacks4/colw8pt1/refs/heads/main/588E6FFA.CNNAppforWindows_1.2.3.0_neutral__cs8eyncph15zy.appx"
+}
