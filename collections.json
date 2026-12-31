@@ -1,0 +1,44 @@
+{
+  "collections": [
+    {
+      "id": "redStripeDeals",
+      "title": "Red Stripe Deals",
+      "apps": ["flipboard", "moblu", "bbcGoodFood"]
+    },
+    {
+      "id": "gettingStarted",
+      "title": "Getting Started",
+      "apps": ["facebook", "googleSearch", "skype"]
+    },
+    {
+      "id": "indieGamesSpotlight",
+      "title": "Indie Games Spotlight",
+      "apps": ["flappyBird", "snapAttack", "zombieTsunami"]
+    },
+    {
+      "id": "theNewsstand",
+      "title": "The Newsstand",
+      "apps": ["bbcGoodFood", "hereMaps", "atlantasFree"]
+    },
+    {
+      "id": "essentialGames",
+      "title": "Essential Games",
+      "apps": ["asphalt8Airborne", "raymanFiestaRun", "deliciousEmilysHoneymoonCruise"]
+    },
+    {
+      "id": "dishesAndDining",
+      "title": "Dishes and Dining",
+      "apps": ["bbcGoodFood", "viber", "zara"]
+    },
+    {
+      "id": "studentsAndScholars",
+      "title": "Students and Scholars",
+      "apps": ["hereMaps", "microsoftSolitaireCollection", "googleSearch"]
+    },
+    {
+      "id": "greatXboxGames",
+      "title": "Great Xbox Games",
+      "apps": ["kinectimalsUnleashed", "asphalt8Airborne", "snapAttack"]
+    }
+  ]
+}

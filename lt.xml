@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tile>
+  <visual branding="logo">
+
+    <binding template="TileSmall">
+      <text>soon</text>
+    </binding>
+
+    <binding template="TileMedium">
+      <text>Live Tile</text>
+      <text>"Coming Soon"</text>
+    </binding>
+    
+    <binding template="TileWide310x150SmallImageAndText02">
+      <image 
+        id="1" 
+        src="https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/app.png" 
+        hint-align="stretch" hint-crop="none" hint-weight="1"/>
+      <text id="1">app</text>
+      <text id="2">by: publisher</text>
+      <text id="3">Free</text>
+    </binding>
+
+    <binding template="TileSquare310x310SmallImageAndText01">
+      <image 
+        id="1" 
+        src="https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/app.png" 
+        hint-align="stretch" hint-crop="none" hint-weight="1"/>
+      <text id="1">app</text>
+      <text id="2">by: publisher</text>
+      <text id="3">Free</text>
+    </binding>
+
+  </visual>
+</tile>
