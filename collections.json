@@ -4,6 +4,11 @@
       "id": "1",
       "title": "Picks",
       "apps": ["newsRetiled", "weatherRetiled", "Geode", "CBN", "ReWindowsStore",  "freshPaint", "cutTheRope","crossyRoad","twitterBlueTweety"]
+    },
+    {
+"id": "2",
+      "title": "Top Apps",
+      "apps": ["myTube", "openTracks", "financeRetiled", "T-Video", "T-Notes",  "networkSpeedTest"]  
     }
-  ]
+      ]
 }
