@@ -1,5 +1,59 @@
 {
   "collections": [
+     {
+      "id": "3",
+      "title": "Greatt Xbox Games",
+      "apps": [
+        "xboxApp",
+        "xboxGamesAppRetiled",
+        "msMajong",
+        "msMinesweeper",
+        "fruitNinja",
+        "raymanFiestaRun",
+        "raymanJungleRun",
+        "sonicDash",
+        "survivalCraft2",
+        "crossyRoad",
+        "cutTheRope",
+        "cutTheRope2",
+        "angryBirdsSpace",
+        "angryBirdsStarWars",
+        "templeRunOz",
+        "wordament",
+        "08_microsoft_solitaire_collection",
+        "09_pinball_fx2",
+        "03_reckless_racing_ultimate",
+        "04_throne_together",
+        "05_shuffle_party",
+        "06_adera",
+        "07_adera_lite",
+        "minion_rush",
+        "farming_simulator_14",
+        "DrawAStickManEPIC",
+        "DrawAStickmanEPIC2",
+        "ClassiCube",
+        "WildTangetGames"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "The NewsStand",
+      "apps": [
+        "newsRetiled",
+        "CNN",
+        "CBN",
+        "WatchESPN"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Picture Perfect Photos",
+      "apps": [
+        "freshPaint",
+        "adobePhotoshop",
+        "WindowsMovieMoments"
+      ]
+    },
         {
       "id": "a",
       "title": "Getting started",
