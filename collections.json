@@ -2,8 +2,8 @@
   "collections": [
     {
       "id": "1",
-      "title": "Good Apps",
-      "apps": ["newsRetiled", "weatherRetiled"]
+      "title": "Picks",
+      "apps": ["newsRetiled", "weatherRetiled", "Geode", "CBN", "ReWindowsStore",  "freshPaint", "cutTheRope","crossyRoad","twitterBlueTweety"]
     }
   ]
 }
