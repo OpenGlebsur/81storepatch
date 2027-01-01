@@ -1,47 +1,31 @@
 {
   "spotlight": {
     "appNames": [
-      "ReWindowsStore",
-      "twitterBlueTweety",
-      "crossyRoad",
-      "openTracks"
+      "newsRetiled",
+      "weatherRetiled"
+  
     ]
   },
   "featuredApps": {
     "appNames": [
       "weatherRetiled",
-      "newsRetiled",
-      "freshPaint",
-      "cutTheRope",
-      "twitterBlueTweety",
-      "crossyRoad",
-       "Geode",
-       "ReWindowsStore",
-       "CBN"
+    
+      "newsRetiled"
+   
     ]
   },
   "topApps": {
     "appNames": [
-      "myTube",
-      "adobePhotoshop",
-      "openTracks",
-      "networkSpeedTest",
-      "kindle",
-      "financeRetiled",
-            "T-Video",
-            "T-Notes"
+      "newsRetiled",
+      "weatherRetiled"
+
 
 
     ]
   },
   "topGames": {
     "appNames": [
-      "angryBirdsSpace",
-      "msMinesweeper",
-      "cutTheRope",
-      "whereismyWhater",
-      "fruitNinja",
-      "raymanJungleRun"
+      "angryBirdsSpace"
     ]
   }
 }
