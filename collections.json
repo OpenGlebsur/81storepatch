@@ -1,5 +1,10 @@
 {
   "collections": [
+        {
+      "id": "a",
+      "title": "Getting started",
+      "apps": ["weatherRetiled","freshPaint","twitterBlueTweety", "myTube"]
+    },
     {
       "id": "1",
       "title": "Picks",
