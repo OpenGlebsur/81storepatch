@@ -1,0 +1,19 @@
+{
+    "displayname" : "Windows 8.1",
+    "productType" : "app",
+    "category" : "Productivity",
+    "publisher": "Microsoft Corporation",
+    "copyright": "© 2013 Microsoft Corporation. All rights reserved.",
+    "description": "You can not download Windows 8.1 from here to download Windows 8.1 please visit this link: https://archive.org/details/win-8.1/",
+    "mainStars": "4",
+    "ratingNumber": "4.0",
+    "ratingsCount": "89",
+    "size": "Unknown",
+    "ageRating": "Everyone",
+    "imgUrl" : "https://github.com/w-8-1-projects/Rework-Store-Revived-Archive/releases/download/AaI/win8.png",
+    "pageimg1": "https://github.com/w-8-1-projects/Rework-Store-Revived-Archive/releases/download/AaI/.png",
+    "pageimg2": "https://github.com/w-8-1-projects/Rework-Store-Revived-Archive/releases/download/AaI/.PNG",
+    "pageimg3": "https://github.com/w-8-1-projects/Rework-Store-Revived-Archive/releases/download/AaI/.PNG",
+    "downloadUri" : "https://archive.org/details/win-8.1/"
+
+}

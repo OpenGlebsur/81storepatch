@@ -1,0 +1,9 @@
+{
+  "displayname": "Windows Phone App",
+  "productType": "app",
+  "publisherName": "Microsoft Corporation",
+  "fileType": ".appx",
+  "category": "utility",
+  "imgUrl": "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/WindowsPhoneApp.png",
+  "downloadUri": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Apps/Windows%20Phone%20App/wpapp.appx"
+}
